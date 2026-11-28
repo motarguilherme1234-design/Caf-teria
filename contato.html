@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato & Reservas | Grão & Aroma</title>
+
+    <!-- Favicon da aba com Grão de Café Torrado -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='40%25' cy='35%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%23A85A32'/%3E%3Cstop offset='60%25' stop-color='%235C2D16'/%3E%3Cstop offset='100%25' stop-color='%232C1509'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='%232C1E16'/%3E%3Cg transform='rotate(-28 32 32)'%3E%3Cellipse cx='32' cy='32' rx='16' ry='22' fill='url(%23g)' stroke='%23E59A59' stroke-width='2'/%3E%3Cpath d='M32 11C28 21 36 43 32 53' fill='none' stroke='%231E0D05' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M33.5 12C29.5 21 37.5 43 33.5 52' fill='none' stroke='%23C87D4B' stroke-width='1.2' stroke-linecap='round' opacity='0.7'/%3E%3C/g%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">
+                <svg class="logo-svg" width="42" height="42" viewBox="0 0 68 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="xicaraGrad" x1="10" y1="22" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFDF9"/>
+                            <stop offset="60%" stop-color="#F2E4D4"/>
+                            <stop offset="100%" stop-color="#D4B89E"/>
+                        </linearGradient>
+                        <radialGradient id="cremaGrad" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#E59A59"/>
+                            <stop offset="65%" stop-color="#8C4A27"/>
+                            <stop offset="100%" stop-color="#3B1E10"/>
+                        </radialGradient>
+                        <radialGradient id="graoCafeGrad" cx="35%" cy="30%" r="70%">
+                            <stop offset="0%" stop-color="#B5653A"/>
+                            <stop offset="55%" stop-color="#693318"/>
+                            <stop offset="100%" stop-color="#2B1207"/>
+                        </radialGradient>
+                        <linearGradient id="vaporGrad" x1="0" y1="20" x2="0" y2="4" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#E8A878" stop-opacity="0.85"/>
+                            <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M21 18C21 14 24 13 24 9C24 6 22 5 22 4" stroke="url(#vaporGrad)" stroke-width="2.3" stroke-linecap="round"/>
+                    <path d="M29 16C29 11 33 10 33 6C33 4 31 3 31 2" stroke="url(#vaporGrad)" stroke-width="2.3" stroke-linecap="round"/>
+                    <path d="M37 18C37 14 40 13 40 10C40 7 38 6 38 5" stroke="url(#vaporGrad)" stroke-width="2.1" stroke-linecap="round"/>
+                    <path d="M44 28H48C51.3137 28 54 30.6863 54 34C54 37.3137 51.3137 40 48 40H43" stroke="#E6D2BE" stroke-width="3.8" stroke-linecap="round"/>
+                    <path d="M11 24H45V36C45 45.3888 37.3888 53 28 53C18.6112 53 11 45.3888 11 36V24Z" fill="url(#xicaraGrad)"/>
+                    <ellipse cx="28" cy="24" rx="17" ry="4.5" fill="#F8EFE6"/>
+                    <ellipse cx="28" cy="24" rx="14.5" ry="3.2" fill="url(#cremaGrad)"/>
+                    <ellipse cx="28" cy="54.5" rx="21" ry="3.2" fill="#C87D4B"/>
+                    <g transform="rotate(-26 52 46)">
+                        <ellipse cx="52" cy="48" rx="9.5" ry="13" fill="#1A0F0A" fill-opacity="0.55"/>
+                        <ellipse cx="52" cy="46" rx="9.5" ry="13" fill="url(#graoCafeGrad)" stroke="#E59A59" stroke-width="1.2"/>
+                        <path d="M52 34C49.5 40 54.5 52 52 58" stroke="#1F0C04" stroke-width="2.2" stroke-linecap="round"/>
+                        <path d="M53.2 35C51 40.5 55.5 51.5 53.2 57" stroke="#D98A54" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/>
+                    </g>
+                </svg>
+                <span>Grão & Aroma</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Cafés & Início</a>
+                <a href="cardapio.html">Cardápio Completo</a>
+                <a href="contato.html" class="ativo">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pagina-interna">
+        <div class="container">
+            <header class="cabecalho-pagina">
+                <span class="tag">Atendimento Direto & Reservas</span>
+                <h1>Venha Tomar um Café Conosco</h1>
+                <p>Garanta sua mesa no espaço coworking, encomende pacotes torrados na hora ou tire dúvidas com nossos baristas.</p>
+            </header>
+
+            <div class="contato-flex">
+                <!-- COLUNA 1: Cartão da Loja -->
+                <section class="info-contato">
+                    <div class="status-loja-badge">
+                        <span class="ponto-pulsante"></span>
+                        <span>Atendimento • Seg a Sáb</span>
+                    </div>
+
+                    <h2>Nossa Cafeteria</h2>
+                    
+                    <div class="info-bloco">
+                        <strong>📍 Endereço</strong>
+                        <p>Rua das Palmeiras, 420 - Centro<br>Salto - SP</p>
+                    </div>
+
+                    <div class="info-bloco">
+                        <strong>⏰ Horário de Funcionamento</strong>
+                        <p>Segunda a Sexta: 07h30 às 20h00<br>Sábados: 08h30 às 18h00<br>Domingos: Fechado para torra</p>
+                    </div>
+
+                    <div class="info-bloco">
+                        <strong>📞 WhatsApp & Encomendas</strong>
+                        <p>(11) 99999-4321</p>
+                        <div class="atalhos-contato-flex">
+                            <a href="tel:+5511999994321" class="btn-copiar">📞 Ligar agora</a>
+                            <a href="https://wa.me/5511999994321?text=Olá!%20Vim%20pelo%20site%20da%20Grão%20%26%20Aroma%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" class="btn-whatsapp-direto">
+                                💬 Chamar no Whats
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mapa-preview">
+                        <div class="mapa-overlay">
+                            <span>🗺️ Centro Histórico • Estacionamento ao lado</span>
+                            <a href="https://maps.google.com/?q=Salto+SP" target="_blank" rel="noopener" class="link-rota">Traçar rota →</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- COLUNA 2: Formulário 100% HTML5 + CSS Interativo -->
+                <section class="form-contato-box">
+                    <h2>Como podemos te atender?</h2>
+                    <p class="sub-form">Escolha o assunto e preencha seus dados abaixo:</p>
+
+                    <form class="form-contato" action="#confirmacao-envio" method="get">
+                        <div class="chips-motivo-flex" role="group" aria-label="Motivo do contato">
+                            <label class="chip-radio">
+                                <input type="radio" name="motivo" value="reserva" checked>
+                                <span>🪑 Reservar Mesa</span>
+                            </label>
+                            <label class="chip-radio">
+                                <input type="radio" name="motivo" value="encomenda">
+                                <span>📦 Encomendar Grãos</span>
+                            </label>
+                            <label class="chip-radio">
+                                <input type="radio" name="motivo" value="evento">
+                                <span>🎉 Evento / Coffee Break</span>
+                            </label>
+                        </div>
+
+                        <div class="linha-dupla-flex">
+                            <div class="campo">
+                                <label for="nome">Seu nome *</label>
+                                <input type="text" id="nome" name="nome" placeholder="Ex: Guilherme Almeida" minlength="3" required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="whatsapp">WhatsApp para retorno *</label>
+                                <input 
+                                    type="tel" 
+                                    id="whatsapp" 
+                                    name="whatsapp"
+                                    placeholder="Ex: 11999990000" 
+                                    inputmode="numeric"
+                                    pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$"
+                                    maxlength="15"
+                                    title="Digite apenas o DDD seguido do número (10 ou 11 dígitos), sem precisar de parênteses."
+                                    required
+                                >
+                                <small class="dica-campo">Só números com DDD (não precisa usar parênteses)</small>
+                            </div>
+                        </div>
+
+                        <div class="linha-dupla-flex box-reserva-destaque">
+                            <div class="campo">
+                                <label for="data-reserva">Data preferida</label>
+                                <input type="date" id="data-reserva" name="data">
+                            </div>
+                            <div class="campo">
+                                <label for="pessoas">Quantidade de pessoas</label>
+                                <select id="pessoas" name="pessoas">
+                                    <option value="1">1 pessoa (Espaço Coworking)</option>
+                                    <option value="2" selected>2 pessoas</option>
+                                    <option value="4">3 a 4 pessoas</option>
+                                    <option value="5+">Grupo (+5 pessoas)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="mensagem">Observações ou pedido antecipado *</label>
+                            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Ex: Mesa perto da tomada ou pacote de Cerrado Mineiro moído para V60..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primario btn-full">Enviar Solicitação →</button>
+                    </form>
+
+                    <!-- Alerta de Confirmação via :target no CSS Puro -->
+                    <div id="confirmacao-envio" class="alerta-sucesso-css">
+                        <div class="icone-sucesso-mini">✓</div>
+                        <div>
+                            <strong>Solicitação enviada com sucesso!</strong>
+                            <p>Nossa equipe recebeu seus dados e responderá no seu WhatsApp em instantes.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- FAQ em HTML5 Nativo (<details>) -->
+            <section class="faq-section">
+                <h2 class="titulo-secao">Dúvidas Frequentes</h2>
+                <div class="faq-lista">
+                    <details class="faq-item" open>
+                        <summary>Posso levar meu notebook para estudar ou trabalhar na cafeteria?</summary>
+                        <p>Com certeza! Temos uma área dedicada com tomadas em todas as mesas, iluminação natural e Wi-Fi fibra ótica gratuito de 600 Mega para clientes.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Vocês moem o café na hora conforme o meu método de preparo?</summary>
+                        <p>Sim! Na compra de qualquer pacote (250g, 500g ou 1kg), moemos na hora na granulometria exata para Espresso, Hario V60, Melitta, Prensa Francesa ou Cafeteira Italiana.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Há opções sem lactose ou bebidas vegetais?</summary>
+                        <p>Trabalhamos com leite zero lactose e bebidas vegetais de aveia e amêndoas (versão barista para vaporização cremosa) sem custo adicional nas bebidas quentes e geladas.</p>
+                    </details>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p>© 2026 Grão & Aroma Cafeteria. Todos os direitos reservados.</p>
+            <p>Seg a Sáb: 07h30 às 20h00</p>
+        </div>
+    </footer>
+</body>
+</html>
